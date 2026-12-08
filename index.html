@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fbf8f1">
+  <meta name="description" content="Explore the 2025 Mindanao and Visayas yearbook edition from Colegio de Maharlika.">
+  <title>Mindanao &amp; Visayas — 2025 Yearbook</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="MTCGS E-Yearbook home">
+      <span class="brand-seal" aria-hidden="true">M</span>
+      <span><strong>MTCGS</strong><small>E-YEARBOOK</small></span>
+    </a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#edition">The edition</a>
+      <a href="#stories">Inside the pages</a>
+      <a href="#student-finder">Find a student</a>
+      <a href="#inserts">Leadership messages</a>
+      <a href="#archive">Page library</a>
+    </nav>
+    <div class="header-actions">
+      <button class="theme-button" id="themeButton" type="button" aria-label="Switch to dark theme"
+        title="Toggle light and dark theme">
+        <span id="themeIcon" aria-hidden="true">☾</span>
+      </button>
+      <a class="nav-cta" href="#archive">Explore the book <span aria-hidden="true">↗</span></a>
+      <button class="menu-button" id="menuButton" type="button" aria-label="Open navigation" aria-expanded="false"
+        aria-controls="mobileMenu">☰</button>
+    </div>
+  </header>
+
+  <dialog class="mobile-menu" id="mobileMenu" aria-label="Navigation">
+    <button class="mobile-menu-close" id="closeMenu" type="button" aria-label="Close navigation">×</button>
+    <a href="#edition">The edition</a>
+    <a href="#stories">Inside the pages</a>
+    <a href="#student-finder">Find a student</a>
+    <a href="#inserts">Leadership messages</a>
+    <a href="#reader">Read the book</a>
+    <a href="#archive">Page library</a>
+  </dialog>
+
+  <main id="top">
+    <section class="hero" id="edition">
+      <div class="hero-orbit hero-orbit-one" aria-hidden="true"></div>
+      <div class="hero-orbit hero-orbit-two" aria-hidden="true"></div>
+      <div class="hero-content">
+        <span class="edition-pill"><i></i> DIGITAL YEARBOOK <b>·</b> BATCH 2025</span>
+        <h1>A year in purple.<br><em>A story that stays.</em></h1>
+        <p>Faces, milestones, and the words we want to remember. Step inside the Mindanao &amp; Visayas edition and
+          revisit the people who made it ours.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#reader">Open the yearbook <span aria-hidden="true">↗</span></a>
+          <a class="button button-quiet" href="#stories">Take a first look <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-meta"><span class="meta-spark" aria-hidden="true">✳</span> COLEGIO DE MAHARLIKA <span
+            class="meta-divider">/</span> MINDANAO &amp; VISAYAS</div>
+      </div>
+      <div class="hero-book">
+        <div class="book-back" aria-hidden="true"><img src="THUMBS/cover-back.jpg" alt=""></div>
+        <button class="cover-button" id="coverButton" type="button" aria-label="View the yearbook cover larger">
+          <img class="cover-image" src="THUMBS/cover-front.jpg" alt="Batch 2025 yearbook front cover"
+            fetchpriority="high">
+        </button>
+        <div class="cover-stamp"><span>THE COMPLETE<br>EDITION</span><b>2025</b></div>
+        <div class="floating-note"><span class="note-seal" aria-hidden="true">✦</span><span><b>Kept in every
+              page</b><small>Our people. Our stories.</small></span></div>
+      </div>
+      <a class="scroll-cue" href="#stories"><span></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="edition-stats" aria-label="Edition overview">
+      <div class="stats-inner">
+        <article class="stat-card stat-highlight"><span class="stat-icon">▤</span><strong>86</strong><span>yearbook
+            pages</span></article>
+        <article class="stat-card"><span class="stat-icon">✳</span><strong>08</strong><span>message inserts</span>
+        </article>
+        <article class="stat-card"><span class="stat-icon">◈</span><strong>02</strong><span>cover artworks</span>
+        </article>
+        <article class="stat-card stat-note"><span>ONE EDITION</span><strong>Countless memories.</strong><small>Made to
+            be revisited, one page at a time.</small></article>
+      </div>
+    </section>
+
+    <section class="section stories-section" id="stories">
+      <div class="section-heading reveal">
+        <div>
+          <span class="eyebrow">A FEW PLACES TO BEGIN</span>
+          <h2>Every page holds<br><em>a little something.</em></h2>
+        </div>
+        <p>Take a guided first look, then wander through all 86 pages at your own pace.</p>
+      </div>
+      <div class="story-grid">
+        <button class="story-card story-card-staff reveal" type="button" data-open-page="1">
+          <img src="THUMBS/page-01.jpg" alt="" loading="lazy">
+          <span class="story-overlay"></span>
+          <span class="story-index">01 <i>—</i> THE PEOPLE</span>
+          <span class="story-copy"><small>OPEN PAGE 01</small><strong>Meet the people<br>behind the
+              journey.</strong><span>Teaching and non-teaching staff <b>↗</b></span></span>
+        </button>
+        <button class="story-card story-card-letter reveal" type="button" data-open-page="3">
+          <img src="THUMBS/page-03.jpg" alt="" loading="lazy">
+          <span class="story-overlay"></span>
+          <span class="story-index">03 <i>—</i> WORDS TO KEEP</span>
+          <span class="story-copy"><small>OPEN PAGE 03</small><strong>A message for<br>the next
+              chapter.</strong><span>Read the letter to graduates <b>↗</b></span></span>
+        </button>
+        <button class="story-card story-card-class reveal" type="button" data-open-page="10">
+          <img src="THUMBS/page-10.jpg" alt="" loading="lazy">
+          <span class="story-overlay"></span>
+          <span class="story-index">10 <i>—</i> CLASS PORTRAITS</span>
+          <span class="story-copy"><small>OPEN PAGE 10</small><strong>Faces of a<br>shared season.</strong><span>Explore
+              the student pages <b>↗</b></span></span>
+        </button>
+      </div>
+    </section>
+
+    <section class="section student-finder-section" id="student-finder">
+      <div class="section-heading reveal">
+        <div>
+          <span class="eyebrow">THE STUDENT DIRECTORY · PROPOSAL DEMO</span>
+          <h2>Find a face<br><em>from your class.</em></h2>
+        </div>
+        <p>Search a student's name to see only that student's profile, or choose a section to browse its sample
+          students.</p>
+      </div>
+      <div class="student-finder-panel reveal">
+        <div class="student-finder-controls">
+          <label class="student-field student-name-field">
+            <span>Student name</span>
+            <span class="student-input-wrap"><span aria-hidden="true">⌕</span><input id="studentSearch" type="search"
+                placeholder="Try April Joy Biliones" autocomplete="off"></span>
+          </label>
+          <label class="student-field">
+            <span>Section</span>
+            <select id="studentSection">
+              <option value="">All sample sections</option>
+              <option value="ABM|North Cotabato">ABM · North Cotabato</option>
+            </select>
+          </label>
+          <label class="student-field">
+            <span>Record type</span>
+            <select id="studentRecordType">
+              <option value="">All sample records</option>
+              <option value="honors">Honors example</option>
+              <option value="regular">Regular example</option>
+            </select>
+          </label>
+        </div>
+        <div class="student-demo-note">
+          <span>PROPOSAL DEMO</span>
+          <p>Student names and section are transcribed from the yearbook scan. Honors and regular labels are
+            placeholders for this proposal, not verified award records.</p>
+        </div>
+        <p class="student-result-summary" id="studentResultSummary" role="status" aria-live="polite"></p>
+        <div class="student-results" id="studentResults"></div>
+        <p class="student-empty" id="studentEmpty" hidden>No students match those filters. Try another name or section.
+        </p>
+      </div>
+    </section>
+
+    <section class="reader-section" id="reader">
+      <div class="reader-wrap">
+        <div class="reader-intro reveal">
+          <span class="eyebrow eyebrow-light">THE DIGITAL EDITION</span>
+          <h2>Turn back<br>to your <em>favorite.</em></h2>
+          <p>Browse the original yearbook artwork in full. Flip through page by page, jump to a number, or open a page
+            for a closer look.</p>
+          <div class="reader-shortcuts">
+            <button type="button" data-open-page="1"><span>01</span> Staff</button>
+            <button type="button" data-open-page="3"><span>03</span> Messages</button>
+            <button type="button" data-open-page="10"><span>10</span> Portraits</button>
+            <button type="button" id="openContents"><span>···</span> All pages</button>
+          </div>
+        </div>
+        <div class="reader-panel reveal">
+          <div class="reader-topline">
+            <div><span class="reader-kicker">MINDANAO &amp; VISAYAS</span>
+              <h3>Our year, remembered.</h3>
+            </div>
+            <span class="reader-live"><i></i> EDITION OPEN</span>
+          </div>
+          <div class="book-stage" id="bookStage">
+            <button class="page-arrow page-arrow-left" id="previousButton" type="button"
+              aria-label="Previous page">←</button>
+            <figure class="page-frame" id="pageFrame">
+              <img id="yearbookPage" src="THUMBS/cover-front.jpg" alt="Yearbook front cover">
+              <figcaption id="pageCaption">FRONT COVER</figcaption>
+            </figure>
+            <button class="page-arrow page-arrow-right" id="nextButton" type="button" aria-label="Next page">→</button>
+          </div>
+          <div class="reader-controls">
+            <span class="page-count"><strong id="pageCount">COVER</strong><i>/</i> 86 PAGES</span>
+            <div class="reader-tools">
+              <button class="tool-button" id="zoomButton" type="button" aria-label="Open page zoom" title="Zoom page">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <circle cx="10.8" cy="10.8" r="6.8"></circle>
+                  <path d="m16 16 4.5 4.5M10.8 7.5v6.6M7.5 10.8h6.6"></path>
+                </svg>
+              </button>
+              <button class="tool-button" id="fullscreenButton" type="button" aria-label="Enter fullscreen"
+                title="Fullscreen">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M8 4H4v4M16 4h4v4M20 16v4h-4M4 16v4h4"></path>
+                </svg>
+              </button>
+              <button class="all-pages-button" id="contentsButton" type="button">Page index <span
+                  aria-hidden="true">↗</span></button>
+            </div>
+          </div>
+          <div class="reader-progress">
+            <span>FRONT</span>
+            <input id="pageSlider" type="range" min="0" max="87" value="0" aria-label="Choose a yearbook page">
+            <span>BACK</span>
+          </div>
+          <p class="keyboard-hint"><kbd>←</kbd><kbd>→</kbd> turn pages <i>·</i> <kbd>F</kbd> fullscreen <i>·</i> swipe
+            on touch screens</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section insert-section" id="inserts">
+      <div class="section-heading reveal">
+        <div><span class="eyebrow">WORDS FROM OUR LEADERS</span>
+          <h2>Messages worth<br><em>remembering.</em></h2>
+        </div>
+        <p>Eight messages, presented as web-style headlines. Select a story to open its original yearbook insert.</p>
+      </div>
+      <div class="insert-grid" id="insertGrid"></div>
+    </section>
+
+    <section class="section archive-section" id="archive">
+      <div class="section-heading archive-heading reveal">
+        <div><span class="eyebrow">THE COMPLETE COLLECTION</span>
+          <h2>Find your way<br>through the <em>pages.</em></h2>
+        </div>
+        <p>Search by page number or filter the collection to jump into the edition.</p>
+      </div>
+      <div class="archive-tools reveal">
+        <div class="filter-tabs" role="group" aria-label="Filter yearbook pages">
+          <button type="button" class="filter-tab active" data-filter="all">Everything <span>88</span></button>
+          <button type="button" class="filter-tab" data-filter="pages">Yearbook pages <span>86</span></button>
+          <button type="button" class="filter-tab" data-filter="covers">Covers <span>2</span></button>
+        </div>
+        <label class="page-search"><span aria-hidden="true">⌕</span><input id="pageSearch" type="search"
+            placeholder="Find a page number" aria-label="Search yearbook page numbers"><kbd>/</kbd></label>
+      </div>
+      <div class="archive-grid" id="archiveGrid"></div>
+      <p class="archive-empty" id="archiveEmpty" hidden>No pages match that search. Try a number from 1 to 86.</p>
+      <div class="archive-footer"><span id="archiveCount">Showing 12 of 88</span><button class="button button-outline"
+          id="loadMore" type="button">Load more pages <span aria-hidden="true">↓</span></button></div>
+    </section>
+
+    <section class="closing-band">
+      <div class="closing-decoration" aria-hidden="true">✳</div>
+      <span class="eyebrow eyebrow-light">A KEEPSAKE, IN EVERY FRAME</span>
+      <h2>Once part of the story.<br><em>Always part of the family.</em></h2>
+      <p>Come back when you want to remember where this chapter began.</p>
+      <a class="button button-gold" href="#reader">Open the yearbook <span aria-hidden="true">↑</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-main">
+      <a class="brand footer-brand" href="#top">
+        <span class="brand-seal" aria-hidden="true">M</span>
+        <span><strong>MTCGS</strong><small>E-YEARBOOK</small></span>
+      </a>
+      <p>A digital keepsake for the Colegio de Maharlika community.<br>Mindanao &amp; Visayas · Batch 2025</p>
+      <div class="footer-links"><a href="#stories">Inside the pages</a><a href="#student-finder">Find a student</a><a
+          href="#inserts">Leadership messages</a><a href="#archive">Page library</a></div>
+    </div>
+    <div class="footer-bottom"><span>MADE OF MOMENTS. KEPT FOR ALWAYS.</span><a href="#top">BACK TO TOP ↑</a></div>
+  </footer>
+
+  <dialog class="contents-dialog" id="contentsDialog" aria-labelledby="contentsTitle">
+    <div class="dialog-header">
+      <div><span class="eyebrow">THE COMPLETE EDITION</span>
+        <h2 id="contentsTitle">Choose a page.</h2>
+        <p>Jump directly to any page or cover.</p>
+      </div>
+      <button class="dialog-close" id="closeContents" type="button" aria-label="Close page index">×</button>
+    </div>
+    <div class="contents-grid" id="contentsGrid"></div>
+  </dialog>
+
+  <dialog class="zoom-dialog" id="zoomDialog" aria-label="Yearbook image viewer">
+    <div class="zoom-toolbar">
+      <button class="zoom-step" id="zoomPrevious" type="button" aria-label="Previous image">←</button>
+      <span id="zoomLabel">FRONT COVER</span>
+      <button class="zoom-step" id="zoomNext" type="button" aria-label="Next image">→</button>
+      <button class="zoom-close" id="closeZoom" type="button" aria-label="Close image viewer">×</button>
+    </div>
+    <div class="zoom-media"><img id="zoomImage" alt=""></div>
+    <p class="zoom-caption" id="zoomCaption"></p>
+  </dialog>
+  <div class="toast" id="errorToast" role="status" aria-live="polite"></div>
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">↑<span
+      id="scrollPercent">0%</span></button>
+</body>
+
+</html>
